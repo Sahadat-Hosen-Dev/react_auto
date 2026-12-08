@@ -1,7 +1,7 @@
 function App() {
   return (
     <>
-      <h1>React Auto completed</h1>
+      <h1>React Auto completed. congratulation auto deploy completed. wow</h1>
     </>
   );
 }
