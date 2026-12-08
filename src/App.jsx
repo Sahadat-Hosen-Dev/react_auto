@@ -1,7 +1,7 @@
 function App() {
   return (
     <>
-      <h1>React Auto</h1>
+      <h1>React Auto completed</h1>
     </>
   );
 }
